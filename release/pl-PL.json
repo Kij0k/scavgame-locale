@@ -4322,10 +4322,10 @@
         },
         {
             "seeGravel": [
-                "It seems I have arrived.",
-                "New ground.",
-                "ETA: Zero hours, zero minutes, and now.. zero seconds.",
-                "How novel. Time to set out, then.",
+                "Wygląda na to, że dotarłem.",
+                "Nowa ziemia.",
+                "ETA: Zero godzin, zero minut, i teraz.. zero sekund.",
+                "Coś nowego. Myślę że czas ruszać.",
                 "Not unlike what I envisioned during training.",
                 "Need to stay rational.",
                 "Peculiar.",
@@ -5499,9 +5499,9 @@
             ],
             "limbmuscle": [
                 "<Limb> nie ru-szyć...",
-                "Du-niek <limb> przestać pra-cę..?",
+                "Du-niek <limb> przestać dzia-łać..?",
                 "Du-niek po-trze-buje nowe <limb>.",
-                "<limb> bez pracy...nnngrrhh...",
+                "<limb> nie działać...nnngrrhh...",
                 "<limb> nie mi-ły..! Gghhrr!",
                 "Duń-ka...<limb> bo-li..!"
             ],
@@ -5684,7 +5684,7 @@
                 "Gghrhrhh... Zmę...czyć!!!",
                 "Ggrhhh...! Prze-stać...",
                 "Ngghhhhrrrrrrhh...",
-                "*Dyszeć*"
+                "*dyszenie*"
             ],
             "freezing": [
                 "Du-niek... Zbyt... Zi-mno...",
@@ -5697,11 +5697,11 @@
                 "Ggrrrh..! Z-a zi-mno..."
             ],
             "emaciated": [
-                "Du-niek... Z-a cienki...",
-                "Cie-nki...",
+                "Du-niek... Z-a chudy...",
+                "chu-dy...",
                 "M...usieć. Jeść wię-cej...",
-                "Du-niek... Cie-nki!!",
-                "Za... Cie-nko..."
+                "Du-niek... Chu-dy!!",
+                "Za... Chu-dy..."
             ],
             "obese": [
                 "Du-niek jeść bar-dzo do-brze!",
@@ -6150,7 +6150,7 @@
             ],
             "thirstyresponse": [
                 "Du-niek pić kałuże... Czuć le-piej... Przyjaciel spróbować?",
-                "Mm-m... Sio-rb cza-ss??"
+                "Mm-m... Sio-rb cza-ss?"
             ],
             "sadresponse": [
                 "Przy-ja-ciel nie w sosie..? Czemu?"
