@@ -4322,7 +4322,7 @@
         },
         {
             "seeGravel": [
-                "Wygląda na to, że trafiłem.",
+                "Wygląda na to, że dotarłem.",
                 "Nowa ziemia.",
                 "ETA: Zero godzin, zero minut, i teraz.. zero sekund.",
                 "Jak oryginalnie. Czas wyruszać.",
@@ -4336,7 +4336,7 @@
             ],
             "eatGood": [
                 "Smaczne.",
-                "Jest to całkiem niezłe.",
+                "Jest to wystarczające.",
                 "Dobre.",
                 "Kompozycja smakowa jest wystarczająco zadowalająca.",
                 "Nie zaszkodzi zaszaleć.",
@@ -4345,7 +4345,7 @@
             ],
             "eatMediocre": [
                 "Niezadowalające.",
-                "Czy to naprawde najlepsza opcja?",
+                "Czy to naprawdę najlepsza opcja?",
                 "Ekscytujące tak samo jak oglądanie schnącej farby.",
                 "Ale nuda..",
                 "Wystarczające by uzupełnić kalorie.",
@@ -4358,7 +4358,7 @@
             ],
             "eatBad": [
                 "Co za okropny smak. Nigdy więcej.",
-                "Ew.",
+                "Fuj.",
                 "Odpychające.",
                 "Okropne.",
                 "Tylko trochę lepsze od głodowania.",
@@ -4366,12 +4366,12 @@
                 "...jeśli muszę.",
                 "Moim kubkom smakowym się to nie spodobało.",
                 "Nie najlepsza decyzja kulinarna.",
-                "Chyba zaraz zwymiotuję."
+                "Rozchoruję się od tego."
             ],
             "refuseEat": [
                 "Odmawiam angażowania się w ten tok myślenia.",
                 "Zwykłe robactwo. Nie.",
-                "Wolałbym umrzeć z głodu.",
+                "Wolałbym cierpieć z głodu.",
                 "Odmawiam.",
                 "Widziałem kamienie wyglądające smaczniej niż to.",
                 "Wolałbym udławić się własną śliną.",
@@ -4381,16 +4381,16 @@
             "tired": [
                 "Czas na odpoczynek nadąża w szybkim tempie.",
                 "Drzemka pomoże mi zachować czujność.",
-                "Moje ciało potrzebuje odpocząć.",
+                "Moje ciało wymaga odpoczynku.",
                 "Moje rezerwy energii się wyczerpują.",
-                "Szybka przerwa jest wymagana aby być wydajnym.",
+                "Szybka przerwa byłaby optymalna dla wydajności.",
                 "Ogarnia mnie znużenie. Czas na przerwę.",
                 "Odpoczynek dobrze mi zrobi.",
-                "Nie mogę pracować będąc zmęczonym. Potrzebuje przerwy.",
+                "Nie mogę pracować będąc zmęczonym. Potrzebuję przerwy.",
                 "Wymagam odpowiedniego miejsca dla mojego odpoczynku.",
-                "Moja świadomość powoli się wyczerpuje.",
+                "Moja świadomość wkrótce się wyczerpie.",
                 "Wymagam miejsca do spania.",
-                "To ważne aby znaleźć schronienie do odpoczynku."
+                "To ważne aby znaleźć schronienie na odpoczynek."
             ],
             "verytired": [
                 "Zaraz... Padnę... Z wyczerpania...",
@@ -4398,17 +4398,17 @@
                 "Świadomość... odlatuje w dal..",
                 "Potrzebuje... się na chwile położyć...",
                 "Spać... Już...",
-                "Małe... rezerwy energii..",
+                "Niskie... rezerwy energii..",
                 "Odlatuje w dal...",
                 "Nie moge... Iść już dalej... Spać...",
                 "Tracę swój balans...",
                 "Zaraz padnę..."
             ],
             "confused": [
-                "Czuje zawroty głowy",
+                "Czuję zawroty głowy.",
                 "Moje oczy mają problem z skupieniem...",
                 "Gardzę tym zamętem.",
-                "Niepotrzebna dezorientacja",
+                "Niepotrzebna dezorientacja.",
                 "Muszę się skupić...",
                 "W mojej głowie słychać tylko szum.",
                 "Nie mogę myśleć klarownie.",
@@ -4418,7 +4418,7 @@
             "wakeup": [
                 "Budzę się.",
                 "Witaj, świecie.",
-                "Powstaje.",
+                "Powstaję.",
                 "Znowu.",
                 "Co teraz.",
                 "Pora wstawać.",
@@ -4433,12 +4433,12 @@
                 "Nie czuję się dobrze.",
                 "Moje ciało zdaje się wzbraniać.",
                 "Coś w moim żołądku wydaje się krzywe.",
-                "Wygląda na to, że jestem chory.",
-                "Wygląda na to, że moje ciało walczy z toksynami."
+                "Wygląda na to że jestem chory.",
+                "Wygląda na to że moje ciało walczy z toksynami."
             ],
             "verysick": [
-                "Zaraz... Wydale... zawartość żołądka...",
-                "Zbyt chory... wy funkcjonować.",
+                "Zaraz... Wydalę... zawartość żołądka...",
+                "Zbyt chory... by funkcjonować.",
                 "Moje ciało... mnie zdradza...",
                 "Muszę pozbyć się.. toksyn...",
                 "Mój żołądek... walczy przeciwko mnie...",
@@ -4452,7 +4452,7 @@
                 "Nadal czuje... smak wymiotów..",
                 "Ech...",
                 "Niesatysfakcjonujące.",
-                "Zmarnowany pokarm."
+                "Zmarnowane składniki odżywcze."
             ],
             "vomitblood": [
                 "Gghh... T-To oznaka krwawienia wewnętrznego...",
@@ -4472,34 +4472,34 @@
                 "To mocno ponad zapotrzebowanie kaloryczne."
             ],
             "hungry": [
-                "Potrzebuje pożywienia",
+                "Potrzebuję pożywienia",
                 "Jestem głodny.",
                 "Wydaje mi się, że potrzebuje pokarmu.",
                 "Ślinka mi cieknie.",
-                "Potrzebuje składników odżywczych",
+                "Potrzebuję składników odżywczych",
                 "Muszę dostarczyć sobie energii.",
-                "Potrzebuje jedzenia."
+                "Potrzebuję jedzenia."
             ],
             "starving": [
-                "Pilnie potrzebuje pokarmu...",
+                "Pilnie potrzebuję pokarmu...",
                 "To bolesny, palący głód.",
-                "Potrzebuje jedzenia by się skupić...",
+                "Potrzebuję jedzenia by się skupić...",
                 "Żołądek... Szlocha...",
                 "Śmierć z głodu nieunikniona.",
                 "Pożywienie...Potrzebne...",
                 "Żywność jest niezbędna do przetrwania."
             ],
             "thirsty": [
-                "Potrzebuję się nawodnić.",
+                "Potrzebuję nawodnienia.",
                 "Powinienem skonsumować wodę.",
                 "Nawodnienie byłoby optymalne.",
                 "Moje gardło wydaje się nadzwyczajnie suche. Werdykt: Słabe nawodnienie.",
                 "Mądre by było wyznaczyć sobie racje wody na dalszą część dnia.",
-                "Potrzebuje wody.",
+                "Potrzebuję wody.",
                 "Potrzebna mi woda."
             ],
             "dehydrated": [
-                "Jestem bardzo odwodniony",
+                "Jestem bardzo odwodniony.",
                 "Zaczynam być niebezpiecznie suchy w środku.",
                 "Nie powinienem racjonować wody...",
                 "Wierzę, że zawartość wody w moim organizmie... jest wyczerpana.",
@@ -4511,30 +4511,30 @@
                 "Dostarczanie płynów jest kluczowe dla przeżycia..."
             ],
             "limbmuscle": [
-                "Moja <limb> jest w stanie unieruchomienia .",
+                "Moja <limb> jest w stanie unieruchomienia.",
                 "Hrrr... Hmmh... Nie mogę używać swojej <limb>.",
                 "Muszę zająć się swoją <limb>.",
                 "Nie mogę użyć swojej <limb>.",
-                "Moja <limb> łaskoczę.",
+                "Moja <limb> łaskocze.",
                 "Dość mocno zraniłem się w <limb>.",
                 "Powinienem lepiej o siebie zadbać.",
                 "Powinienem opatrzyć <limb>."
             ],
             "limbinfected": [
                 "Moja <limb> wydaje się zainfekowana.",
-                "Moja <limb> staje się niepokojąco opuchnięta.",
-                "Moja <limb> pilnie potrzebuje dezynfekcji",
+                "Moja <limb> stała się niepokojąco opuchnięta.",
+                "Moja <limb> pilnie potrzebuje dezynfekcji.",
                 "Lezja na mojej <limb> rośnie.",
-                "Widze infekcje na <limb>.",
+                "Widzę infekcję na <limb>.",
                 "Złapałem choróbsko.",
                 "Moja <limb> jest opuchnięta.",
                 "Moja <limb> jest zainfekowana.",
                 "Moja <limb> ma niepokojący kolor.",
-                "Dziwne plamy pojawiły się na mojej <limb>.",
+                "Dziwne plamy są widoczne na mojej <limb>.",
                 "Zainfekowane."
             ],
             "limbskin": [
-                "Mam sporo otwartych ran na <limb>.",
+                "Mam sporo otwartych ran na mojej <limb>.",
                 "Moja <limb> jest zniekształcona.",
                 "Moja <limb> jest uszkodzona.",
                 "Mam ranę na mojej <limb>.",
@@ -4548,7 +4548,7 @@
                 "Pozwól nam w końcu odejść.",
                 "Mam pewne obawy co do tej sytuacji.",
                 "Mogło być gorzej.",
-                "Trzeba iść naprzód.",
+                "Muszę iść naprzód..",
                 "Przeżyłem gorsze rzeczy.",
                 "Hm.",
                 "Hmmm.",
@@ -4561,18 +4561,18 @@
                 "To mój szczęśliwy dzień."
             ],
             "gloomy": [
-                "Moje szczęście ucieka.",
+                "Moje szczęście się kurczy.",
                 "Głowa do góry.",
                 "To nie jest mój szczęśliwy dzień.",
                 "Jestem pełen obaw.",
                 "Zaczynam mieć dość tych gierek.",
                 "Kłopotliwa sytuacja.",
-                "Sytuacja gwałtownie się pogarsza.",
+                "Gwałtownie pogarszająca się sytuacja.",
                 "Muszę nad tym popracować.",
-                "Testują moją pamięć.",
+                "Testują moją cierpliwość.",
                 "Gorycz.",
                 "Nie mogę zrezygnować ze swojego celu.",
-                "Potrzebuje rozrywki...",
+                "Potrzebuję rozrywki...",
                 "Niskie morale.",
                 "Ale samotny los.",
                 "H-hhnnmm...",
@@ -4580,18 +4580,18 @@
                 "Myśląc o moim położeniu...",
                 "Ruszaj dalej.",
                 "Po Prostu ruszaj dalej.",
-                "Wierzę, że antydepresanty naprawde by pomogły.",
+                "Wierzę że antydepresanty pomogłyby mej sytuacji.",
                 "Potrzebuje pomocy. Wygląda na to, że przeceniłem swoją wytrzymałość."
             ],
             "depressed": [
                 "Zaczyna mi... Być coraz ciężej by... zachować opanowanie.",
                 "..................",
-                "Z trudem znoszę te kare.",
+                "Z trudem znoszę tę karę.",
                 "Jaka okrutna i nie sprawiedliwa kara.",
                 "Z trudem widzę w tym sens.",
                 "Chce aby wszystko się skończyło.",
                 "Chcę aby coś zaspokoiło mój dyskomfort.",
-                "Cierpienie.",
+                "Cierpię.",
                 "Niebezpiecznie niskie morale.",
                 "...Jestem żałosny, czyż nie?",
                 "...Pomocy...",
@@ -4603,7 +4603,7 @@
                 "Hhnnhh..Aaahahahahhh...Gngnhh...",
                 "Utrzymywanie tej fasady robi się trudne.",
                 "Czuje się okropnie.",
-                "Czuję się źle na umyślę.",
+                "Czuję się źle na umyśle.",
                 "Nie wierzę, że uda mi się dotrzeć do celu.",
                 "Moje szanse na przeżycie maleją.",
                 "To teraz moje życie."
@@ -4618,18 +4618,18 @@
                 "CZEMU!??",
                 "AAAGGHHHHHHH!!!! AAAAHHHHHHHHH!!!!!",
                 "...Zabijcie mnie.",
-                "Szanse, żę wyjde z tąd żywy są zerowe.",
+                "Szanse, że wyjde stąd żywy są zerowe.",
                 "Zawiodłem.",
                 "Zapłacę swoim życiem za tę porażke.",
                 "Mundurowym nie ujdzie to na sucho.",
                 "Jestem zbyt żałosny by mi się udało.",
-                "Tylko kupa mięsi i kości...",
+                "Tylko mięsna kupa krwi i kości...",
                 "Jaki okrutny, nie śmieszny żart...",
                 "Już dość...",
                 "Poddaje się.",
                 "Pięęęęęęęknie. Pięknie.",
                 "Za niedługo wszystko się skończy.",
-                "Byłem już martwy jak tylko tu dotarłem.",
+                "Umarłem w chwili gdy tu dotarłem.",
                 "Myliłem się... Nie mogę tego zrobić.",
                 "Tyle z tego mam..."
             ],
@@ -4638,7 +4638,7 @@
                 "GHH! ...To było... Zaskakująco dobre."
             ],
             "suicide": [
-                "Nie mogę. Już dłuzej. Tego znieść. Starczy.",
+                "Nie mogę. Już dłużej. Tego znieść. Starczy.",
                 "AAAAAAAAHHHHHHHHHHHHHHHHHH!!!!! AAAAAAAAGGGGGHHHHHHHHHHHHHHHHHHHHHH!!!!!!! CCCCZZZZZEEEEEMMMMUUUUUUUU!!!???",
                 "Starczy tego. Mam dość.",
                 "Jebać to.",
@@ -4670,24 +4670,24 @@
                 "Tracę krew.",
                 "Jaki piękny odcień żółci.",
                 "Nie! Zła! Zostań w środku, krwi!",
-                "Potrzebuje opatrunków.",
+                "Potrzebuje opatrunku.",
                 "To jest krew, wycieka z mojego ciała.",
                 "Krwawię.",
                 "Potrzebuje pomocy.",
                 "Krew ucieka z mojego ciała w niepokojącym tempie."
             ],
             "bleedingheavy": [
-                "Hh... hmm. Hhhmh... T-To źle. Ja m-muszę to naprawić. Szybko.",
+                "Hh... hmm. Hhhmh... T-To złe. Ja m-muszę to naprawić. Szybko.",
                 "Skup się. Skup się. Skup się. Skup się. Skup się.",
                 "Obecność katastroficznego krwawienia.",
                 "(Bez paniki...)",
                 "Hnnhhh... Hhnm...",
                 "(Jest źle.),",
                 "POMOCY!!",
-                "Jak p-przyjemnie.",
+                "Jak w-wspaniale.",
                 "Nie ma nikogo kto mógłby mi pomóc oprócz mnie.",
-                "Jestem jedynym kto może mi pomóc.",
-                "Muszę zatamować krwawienie, SZYBKO!",
+                "Jestem jedynym kto może siebie samego ocalić.",
+                "Muszę zatamować ten wyciek, SZYBKO!",
                 "Ghh... To nie jest idealne.",
                 "Źle... Źle. Źle!",
                 "Co za o-okropny widok...",
@@ -4696,15 +4696,15 @@
             ],
             "steponglass": [
                 "Jestem okropnie zawiedziony swoją nierozwagą.",
-                "Było tysiąc sposobów, żeby temu zapobiec, a jednak odłamek szkła trafił mi w łapę..",
+                "Było tysiąc sposobów, żeby temu zapobiec, a jednak odłamek szkła znalazł się w mej łapie..",
                 "Ał.",
                 "Źle to obliczyłem.",
                 "Czemu, do diabła, nie hartują tych szyb?",
                 "Odłamki szkła w moich stopach.",
-                "Muszę posprzątać te odłamki"
+                "Muszę posprzątać te odłamki."
             ],
             "seecorpse": [
-                "Lepiej tobie niż mnie.",
+                "Lepiej ty niż ja.",
                 "...Hmh.",
                 "To niepokojący widok.",
                  "...Może resuscytacja by pomogła.",
@@ -4712,7 +4712,7 @@
                 "Ale pech.",
                 "Niezbyt przyjemny widok.",
                 "Taki smutny widok.",
-                "Odbiera chęci do działania.",
+                "Demotywujące.",
                 "*marszczy brwi*",
                 "*wzdycha*",
                 "Nie powinienem ich dotykać.",
@@ -4729,7 +4729,7 @@
             ],
             "seecorpsedesensitized": [
                 "Nowy przyjaciel.",
-                "Jest ich tu na dole tak dużo. To zupełnie nie do przyjęcia. Poruszę tę kwestię z przełożonymi.",
+                "Jest ich tu na dole tak dużo. To zupełnie nie do przyjęcia. Porusze tę kwestię z moimi przełożonymi.",
                 "Łup.",
                 "Resuscytacja tutaj nie pomoże.",
                 "O, patrzcie, kolejny.",
@@ -4777,9 +4777,9 @@
             ],
             "cold": [
                 "Zimno.",
-                "Temperatura mojego ciała jest niższa od przeciętnej.",
-                "Temperatura otoczenia jest niższa od normy.",
-                "*dreszcze*"
+                "Temperatura mojego ciała jest poniżej średniej.",
+                "Temperatura otoczenia jest poniżej normy.",
+                "*dreszcze*",
                 "Jest mi zimno",
                 "Jeśli dalej tak pójdzie, popadnę w hipotermie.",
                 "Nie czuję ciepła w swoim ciele.",
@@ -4788,7 +4788,7 @@
             ],
             "warm": [
                 "Ciepło.",
-                "Temperatura mojego ciała jest wyższa niż przeciętna.",
+                "Temperatura mojego ciała jest powyżej średniej.",
                 "Pocę się.",
                 "Muszę się ochłodzić.",
                 "Okład z lodu okazałby się pomocny.",
@@ -4829,7 +4829,7 @@
                 "Wyssany...",
                 "Jest dość... Trudno... oddychać...",
                 "*kaszel* *kaszel*",
-                "Moje mięśnię... Się... Poddają...",
+                "Moje mięśnie... Się... Poddają...",
                 "Skup się..."
             ],
             "freezing": [
@@ -4869,10 +4869,10 @@
                 "Ciężko mi w płucach."
             ],
             "opiatedsad": [
-                "A pleasant, fleeting feeling...",
-                "...I can finally relax.",
-                "I feel light...",
-                "This is much better."
+                "Wspaniałe, uciekające uczucie...",
+                "...W końcu mogę się zrelaksować.",
+                "Odczuwam lekkość...",
+                "Owiele lepiej."
             ],
             "opiatewithdrawal": [
                 "P-potrzebuję kolejnej dawki opium, natychmiast.",
@@ -4920,7 +4920,7 @@
                 ".....NGHH....",
                 "...A-Agon-nia...",
                 "N...Nhhh...Ghhh...",
-                "H..Mhhh...Hhh..P-pomo-mocy..!",
+                "H..Mhhh...Hhh..P-pomo-cy..!",
                 "Grrrh...",
                 "ZAPRZESTAŃ!!",
                 "PRZESTAŃ!",
@@ -4947,7 +4947,7 @@
                 "Hngh! Przestań!",
                 "*wzdech*",
                 "Hhhnn! Nie, nie rób tego!",
-                "Aż ty...!",
+                "Ach ty...!",
                 "Irytujące!"
             ],
             "wet": [
@@ -4986,7 +4986,7 @@
                 "Wygląda na to, że jestem nieco przeciążony."
             ],
             "watchlike": [
-                "Bzyczy mi w uchu, tak jak podczas eksperymentów. Uważam to za urocze."
+                "Bzyczy mi w uchu, tak eksperymenty. Uważam to za urocze."
             ],
             "drillend": [
                 "Schodzę coraz bliżej celu.",
@@ -4998,7 +4998,7 @@
                 "Hnnng! Hmhn... Muszę unikać ponownego narażenia na tak głośny hałas...",
                 "AAHHHHH!!! ...Nie powinienem był krzyczeć z powodu tak błahego zdarzenia.",
                 "!.......",
-                "...Moje ."
+                "...Moje uszy."
             ],
             "murderregret": [
                 "....H..Hah... Haha... Ha... Hahaha... Ahhahaha.... Hahhh... H-h..a...",
@@ -5028,13 +5028,13 @@
                 "Metaliczny... posmak. Sugeruje... hm...",
                 "Axun si mi vi zi othokent xiekiv si hefoc kemic.",
                 "Witraż zawierał odłamki barwy żółtej, pomarańczowej i czerwonej.",
-                "nicość widzi słońce.",
+                "Nicość widzi słońce.",
                 "Benzyna strzela do ananasów z karabinu maszynowego.",
-                "Światło w tunelu zostaje wywrócone do góry nogami przez drzewa",
+                "Światło w tunelu zostaje wywrócone do góry nogami przez drzewa.",
                 "Coś jest nie tak z moją czaszką.",
                 "Czuję w ustach metaliczny posmak",
                 "Czuję się dziwnie w głowie.",
-                "Jestem złamany.",
+                "Jestem zepsuty.",
                 "Kim jest Joe...?"
             ],
             "lastmoments": [
@@ -5057,7 +5057,7 @@
                 "Fascynujące."
             ],
             "selfdestruct": [
-                "Och, och, dlaczego, co, DLACZEGO!? PRZESTAŃCIE! NIE ZASŁUGUJĘ NA TO! WY, POKRYCI CZYMŚ DEBILE!",
+                "Och, och, dlaczego, co, DLACZEGO!? PRZESTAŃCIE! NIE ZASŁUGUJĘ NA TO! WY MUNDUROWI DEBILE!",
                 "Witaj, pikawko. Co to może oznaczać?"
             ],
             "wwmr": [
@@ -5094,7 +5094,7 @@
                 "......*wzdech*"
             ],
             "endpodexamine": [
-                "Nie ma własnego napędu. Prawdopodobnie byłbym w stanie go uruchomić, wkładając w to średni wysiłek."
+                "Jest niezasilone. Prawdopodobnie byłbym w stanie go uruchomić, wkładając w to średni wysiłek."
             ],
             "ascententer": [
                 "Kapsuła przestała działać. Pora ruszać w górę pieszo. Zostało już niedaleko."
@@ -5126,7 +5126,7 @@
                 "Zasługują na to.",
                 "(Boje się.)",
                 "Ggh...gnoje...",
-                "(Nikt nie będzie tęsknił gdy odejdą.)"
+                "(Nikt nie będzie tęsknił gdy znikną.)"
             ],
             "labcommentcombat": [
                 "NNGRRAAHHH! GIŃ!",
@@ -5139,8 +5139,6 @@
                 "WOŁAJ O POMOC!!! NO DAWAJ!!",
                 "MYŚLICIE, ŻE MOŻECIE MNIE POWSTRZYMAĆ!?",
                 "WASZ CZAS DOBIEGŁ KOŃCA!!"
-            
-
             ],
             "tradermeetnormal": [
                 "Pozdrówienia.",
